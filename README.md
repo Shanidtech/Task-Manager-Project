@@ -141,7 +141,7 @@ Because TaskFlow uses native ES6+ JavaScript modules (`type="module"`), browsers
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/Shanidtech/Task-Manager-Project.git
    ```
 2. **Navigate to the project directory**
    ```bash
