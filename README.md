@@ -110,15 +110,6 @@ flowchart TD
 
 ---
 
-## Application Screenshots
-
-<div align="center">
-  <img src="docs/screenshots/taskflow-dashboard.png" alt="TaskFlow Dashboard View" width="100%" />
-  <p><em>TaskFlow dashboard showing the hero progress preview, live task statistics, task composer, filter bar, and daily quote card.</em></p>
-</div>
-
----
-
 ## Installation and Setup
 
 Clone the repository and navigate into the project directory:
