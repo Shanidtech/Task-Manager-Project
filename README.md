@@ -1,6 +1,16 @@
 # TaskFlow — Organize Your Day
 
-> A calm, responsive, zero-dependency client-side task manager built with semantic HTML5, modern CSS3, and modular ES6+ JavaScript.
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&pause=900&color=4C72F2&center=true&vCenter=true&width=760&lines=Plan+your+day+with+clarity;Turn+small+steps+into+steady+progress;Make+room+for+the+work+that+matters." alt="Animated TaskFlow tagline" />
+
+**A calm, responsive, zero-dependency client-side task manager built with semantic HTML5, modern CSS3, and modular ES6+ JavaScript.**
+
+[![GitHub stars](https://img.shields.io/github/stars/Shanidtech/Task-Manager-Project?style=for-the-badge&logo=github&label=Stars)](https://github.com/Shanidtech/Task-Manager-Project/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Shanidtech/Task-Manager-Project?style=for-the-badge&logo=github&label=Forks)](https://github.com/Shanidtech/Task-Manager-Project/network)
+[![Last commit](https://img.shields.io/github/last-commit/Shanidtech/Task-Manager-Project?style=for-the-badge&logo=git&label=Updated)](https://github.com/Shanidtech/Task-Manager-Project/commits/main)
+
+</div>
 
 ![HTML5](https://img.shields.io/badge/HTML5-Semantic-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-Responsive-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -21,6 +31,7 @@
 - [Installation and Setup](#installation-and-setup)
 - [Running the Application](#running-the-application)
 - [Application Screenshots](#application-screenshots)
+- [Motion & Interaction](#motion--interaction)
 - [External API Integration](#external-api-integration)
 - [Data Persistence & Schema](#data-persistence--schema)
 - [Application Workflow](#application-workflow)
@@ -112,15 +123,26 @@ flowchart TD
 
 ```text
 Task_Manager_Project/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── feature_request.md
+│   └── PULL_REQUEST_TEMPLATE.md
 ├── css/
-│   └── style.css          # Application styles, layout, and component theming
+│   └── style.css                  # Responsive styles, layout, and motion
+├── docs/
+│   └── screenshots/
+│       └── taskflow-dashboard.webp # Full-page application screenshot
 ├── js/
-│   ├── main.js            # Application entry point and event orchestration
-│   ├── quoteService.js    # External quote API service
-│   ├── taskService.js     # Task state management and localStorage persistence
-│   └── ui.js              # DOM rendering and UI state updates
-├── index.html             # Main HTML5 document and semantic layout
-└── JavaScript_Task_Manager_Project_Guide.pdf  # Reference project guide
+│   ├── main.js                    # Application entry point and event orchestration
+│   ├── quoteService.js            # External quote API service
+│   ├── taskService.js             # Task state and localStorage persistence
+│   └── ui.js                      # DOM rendering and UI state updates
+├── index.html                     # Main HTML5 document and semantic layout
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── README.md
+└── SECURITY.md
 ```
 
 ---
@@ -175,11 +197,28 @@ Then open the local URL printed in your terminal.
 
 ## 📸 Application Screenshots
 
-> **Screenshots are not yet included.** Once you capture screenshots of the running application, place them in a `docs/screenshots/` folder and update the links below.
+<p align="center">
+  <img src="docs/screenshots/taskflow-dashboard.webp" alt="TaskFlow full-page dashboard showing the hero area, task progress cards, task list, and daily inspiration section" width="760" />
+</p>
 
-| Desktop Workspace | Task Filtering & Progress |
-| :---: | :---: |
-| *Placeholder: Add desktop screenshot* | *Placeholder: Add filtered view screenshot* |
+<p align="center"><em>TaskFlow desktop workspace — a full-page preview of the current application interface.</em></p>
+
+The screenshot is stored in the repository at <a href="docs/screenshots/taskflow-dashboard.webp">docs/screenshots/taskflow-dashboard.webp</a>. Replace it with a newer capture whenever the interface changes.
+
+## Motion & Interaction
+
+TaskFlow uses restrained motion to make state changes feel clear without distracting from the task list. The README heading above also uses an animated typing SVG; it is decorative and does not affect application functionality.
+
+| Interface element | Motion |
+| :--- | :--- |
+| Hero copy and workspace preview | Soft fade-and-rise entrance using the `enter` keyframes. |
+| Task rows | Brief entrance animation when the list is rendered. |
+| Statistics cards | Small hover lift and a soft shadow. |
+| Buttons and links | Short hover/press transitions for responsive feedback. |
+| Daily progress bar | Smooth width transition as completion changes. |
+| Page navigation | Smooth scrolling to the task composer. |
+
+The stylesheet also includes a `prefers-reduced-motion: reduce` rule that disables non-essential animations and transitions for visitors who request reduced motion in their device settings.
 
 ---
 
